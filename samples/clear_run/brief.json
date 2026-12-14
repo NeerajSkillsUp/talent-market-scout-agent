@@ -1,0 +1,51 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The talent market for Data Analysts in Bangalore features 44 relevant postings with a strong 40.9 percent posted in the last 7 days and top hiring employers including Eurofins GSC IT DC. Compensation transparency is limited with a low disclosure rate of 6.8 percent, though disclosed salaries show a median annual salary of INR 1,600,000. Demand centers heavily around core technical competencies such as Data Analytics and Reporting.",
+  "insights": [
+    {
+      "claim": "Demand and volume is led by 44 relevant postings, with 18 posted in the last 7 days representing 40.9 percent and 44 in the last 30 days representing 100.0 percent, alongside top employers like Eurofins GSC IT DC with 3 postings.",
+      "evidence_count": 44,
+      "confidence": "High",
+      "rationale": "Supported by the total analyzed relevant postings count of 44."
+    },
+    {
+      "claim": "Compensation data is disclosed in 3 postings out of 44 resulting in a 6.8 percent pay disclosure rate, showing a median annual salary of INR 1,600,000 and a middle-50-percent range from INR 1,525,000 to INR 1,775,000.",
+      "evidence_count": 3,
+      "confidence": "Low",
+      "rationale": "Evidence count is based on the disclosed_count of 3, which is below the threshold of 10 supporting postings."
+    },
+    {
+      "claim": "Skills demand is led by Data Analytics with 7 postings, alongside Reporting with 7 postings and Business Intelligence with 5 postings.",
+      "evidence_count": 7,
+      "confidence": "Low",
+      "rationale": "Evidence count is based on the leading skill count of 7, which is below the threshold of 10 supporting postings."
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "INR 1,525,000 – 1,775,000 / year",
+    "top_skills_to_lead": [
+      "Data Analytics",
+      "Reporting",
+      "Business Intelligence",
+      "Analytics",
+      "Data Analysis",
+      "SQL",
+      "Data Quality",
+      "Data Science"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Moderate posting volume combined with low salary transparency creates a competitive hiring landscape.",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": "None required",
+    "postings_analysed": 44,
+    "search_retries": 0,
+    "assumptions": [
+      "Currency is normalized to INR and period is normalized to annual based on the compensation stats.",
+      "Thin-sample caveat applies to compensation and skills insights due to fewer than 10 supporting observations."
+    ]
+  }
+}
